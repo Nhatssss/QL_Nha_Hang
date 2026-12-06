@@ -1,10 +1,10 @@
+SET NOCOUNT ON;
 -- ============================================================
 -- Bao cao: doanh thu theo thang + phat hien hoa don loi value = 0
 -- Chay truc tiep tu GitHub:
---   $q = irm https://raw.githubusercontent.com/Nhatssss/QL_Nha_Hang/main/Scripts/bao_cao_thang.sql
+--   $q = irm https://raw.githubusercontent.com/Nhatssss/QL_Nha_Hang/main/Nha_Hang_Huit/Scripts/bao_cao_thang.sql
 --   sqlcmd -S "(LocalDB)\MSSQLLocalDB" -d NhaHang_HaiDiLao_Mini -W -Q $q
 -- ============================================================
-SET NOCOUNT ON;
 
 DECLARE @Nam int, @Thang int;
 
